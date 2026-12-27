@@ -1,0 +1,12 @@
+Dataset: MAGIC
+Model: Logistic Regression
+Best parameters: {'model__C': 0.1}
+
+              precision    recall  f1-score   support
+
+           0       0.68      0.71      0.70      1338
+           1       0.84      0.82      0.83      2466
+
+    accuracy                           0.78      3804
+   macro avg       0.76      0.77      0.76      3804
+weighted avg       0.78      0.78      0.78      3804

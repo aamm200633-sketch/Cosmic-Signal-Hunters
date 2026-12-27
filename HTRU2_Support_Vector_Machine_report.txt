@@ -1,0 +1,12 @@
+Dataset: HTRU2
+Model: Support Vector Machine
+Best parameters: {'model__C': 0.1}
+
+              precision    recall  f1-score   support
+
+           0       0.99      0.98      0.99      3252
+           1       0.82      0.92      0.86       328
+
+    accuracy                           0.97      3580
+   macro avg       0.90      0.95      0.92      3580
+weighted avg       0.98      0.97      0.97      3580

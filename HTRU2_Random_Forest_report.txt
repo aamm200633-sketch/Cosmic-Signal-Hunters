@@ -1,0 +1,12 @@
+Dataset: HTRU2
+Model: Random Forest
+Best parameters: {'model__max_depth': 20, 'model__min_samples_split': 2, 'model__n_estimators': 200}
+
+              precision    recall  f1-score   support
+
+           0       0.99      0.99      0.99      3252
+           1       0.87      0.89      0.88       328
+
+    accuracy                           0.98      3580
+   macro avg       0.93      0.94      0.93      3580
+weighted avg       0.98      0.98      0.98      3580

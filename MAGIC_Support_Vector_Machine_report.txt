@@ -1,0 +1,12 @@
+Dataset: MAGIC
+Model: Support Vector Machine
+Best parameters: {'model__C': 1}
+
+              precision    recall  f1-score   support
+
+           0       0.68      0.70      0.69      1338
+           1       0.83      0.82      0.83      2466
+
+    accuracy                           0.78      3804
+   macro avg       0.76      0.76      0.76      3804
+weighted avg       0.78      0.78      0.78      3804

@@ -1,0 +1,12 @@
+Dataset: MAGIC
+Model: Random Forest
+Best parameters: {'model__max_depth': None, 'model__min_samples_split': 2, 'model__n_estimators': 200}
+
+              precision    recall  f1-score   support
+
+           0       0.85      0.81      0.83      1338
+           1       0.90      0.92      0.91      2466
+
+    accuracy                           0.88      3804
+   macro avg       0.87      0.87      0.87      3804
+weighted avg       0.88      0.88      0.88      3804
